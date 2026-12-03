@@ -4,31 +4,31 @@
 To develop a Recurrent Neural Network (RNN) model for predicting stock prices using historical closing price data.
 
 ## Problem Statement and Dataset
+<img width="772" height="196" alt="image" src="https://github.com/user-attachments/assets/fb19f9dd-f480-461a-bd3e-4811f6c41f38" />
 
 
 
 ## DESIGN STEPS
-### STEP 1: 
 
-Write your own steps
+## STEP 1:
+Load and normalize data; create sequences.
 
-### STEP 2: 
+## STEP 2:
+Convert data to tensors and set up DataLoader.
+
+## STEP 3:
+Define the RNN model architecture.
+
+## STEP 4:
+Summarize and compile with loss and optimizer.
+
+## STEP 5:
+Train the model with loss tracking.
+
+## STEP 6:
+Predict on test data; plot actual vs. predicted prices.
 
 
-
-### STEP 3: 
-
-
-
-### STEP 4: 
-
-
-
-### STEP 5: 
-
-
-
-### STEP 6: 
 
 
 
@@ -36,9 +36,9 @@ Write your own steps
 
 ## PROGRAM
 
-### Name:
+### Name: AJAYRAJA RATHINAM T
 
-### Register Number:
+### Register Number: 212224240006
 
 ```python
 import numpy as np
@@ -179,14 +179,18 @@ print(f'Actual Price: {actual_prices[-1]}')
 
 ## Training Loss Over Epochs Plot
 
-Include your plot here
+<img width="233" height="740" alt="image" src="https://github.com/user-attachments/assets/a24f486b-6b50-4967-a376-d70fbc9a5fbe" />
+<img width="477" height="377" alt="image" src="https://github.com/user-attachments/assets/b7afff74-58ca-4f8e-b9c7-f05592787770" />
+
 
 ## True Stock Price, Predicted Stock Price vs time
 
-Include your plot here
+<img width="717" height="482" alt="image" src="https://github.com/user-attachments/assets/c4ac1dfa-8748-457c-ab5e-dfe278d6a686" />
+
 
 ### Predictions
-Include the predictions on test data
+<img width="205" height="30" alt="image" src="https://github.com/user-attachments/assets/328d2454-57aa-4105-8e9d-ec59f6987952" />
+
 
 ## RESULT
-Include your result here
+Thus, the Recurrent Neural Network (RNN) model for predicting stock prices using historical closing price data has been developed successfully.
