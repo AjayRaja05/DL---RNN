@@ -180,6 +180,11 @@ print(f'Actual Price: {actual_prices[-1]}')
 ## Training Loss Over Epochs Plot
 
 <img width="233" height="740" alt="image" src="https://github.com/user-attachments/assets/a24f486b-6b50-4967-a376-d70fbc9a5fbe" />
+
+
+
+
+
 <img width="477" height="377" alt="image" src="https://github.com/user-attachments/assets/b7afff74-58ca-4f8e-b9c7-f05592787770" />
 
 
